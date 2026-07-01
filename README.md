@@ -65,7 +65,7 @@ AI ARTICLE SUMMARIZER-Ollama/
 
 ## 🚀 Future Improvements
 
-- Multiple summary modes
+
 - PDF export
 - Summary history
 - Dark mode
